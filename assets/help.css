@@ -69,3 +69,10 @@ th{font-weight:650}
   table:not(.two) td::before{content:attr(data-l);color:var(--soft)}
 }
 @media(max-width:380px){.brand{font-size:0;gap:0}}
+
+.legal-hero{padding-block:40px 56px}
+.legal-hero p{font-size:18px;margin-top:14px}
+.legal-text{padding-block:16px 96px}
+.legal-text h2{font-size:clamp(24px,2.6vw,30px);margin-top:48px}
+@media(max-width:760px){.legal-hero{padding-block:20px 36px}.legal-text{padding-block:4px 64px}}
+.slim .legal{margin-top:0;border-top:0}
